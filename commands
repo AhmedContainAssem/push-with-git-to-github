@@ -1,0 +1,8 @@
+cd /#your project path from your computer#
+rm -rf .git
+git init
+git branch -M main
+git add .
+git commit -m "refactor: complete source code overwrite"
+git remote add origin #your repo link#
+git push -u origin main --force
